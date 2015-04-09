@@ -1,1 +1,1 @@
-> [Wiki](home) ▸ [Api Reference](API-Reference) ▸ **Schema**
+> [Wiki](home) ▸ [API Reference](API-Reference) ▸ **Schema**
