@@ -5,7 +5,7 @@ the base Model class. Once instantiated, models can be different from each
 other, but each will have some of the same base properties and methods presented
 here.
 
-### <a href="Model#_model" name=_model">#</a> **Model**(*options*)
+### <a href="Model#_model" name="_model">#</a> **Model**(*options*)
 
 New models generally have to be constructed to be used, and the base Model
 object will rarely be used by itself.
@@ -37,7 +37,7 @@ var newUser = new User({ name: 'usr::1' });
 ```
 
 
-### <a href="Model#_getValue" name=_getValue">#</a> Model.**getValue**([*getAll*, [*asJson*, [*withComputed*, [*withMethods*]]]])
+### <a href="Model#_getValue" name="_getValue">#</a> Model.**getValue**([*getAll*, [*asJson*, [*withComputed*, [*withMethods*]]]])
 
 Returns a value that is representative of the entire of the entire model. This
 method is used for generating the value that is stored by the adapter, and is
@@ -73,8 +73,8 @@ app.use('/', function(req, res, next) {
 });
 ```
 
-### <a href="Model#_set" name=_set">#</a> Model.**set**(*data*, *cb*)
-### <a href="Model#_primeData" name=_primeData">#</a> Model.**primeData**(*data*, *cb*)
+### <a href="Model#_set" name="_set">#</a> Model.**set**(*data*, *cb*)
+### <a href="Model#_primeData" name="_primeData">#</a> Model.**primeData**(*data*, *cb*)
 
 Both are the same function. They set the values of the fields on the model to
 that from a set of data.
@@ -97,7 +97,7 @@ user.set({
 ```
 
 
-### <a href="Model#_save" name=_save">#</a> Model.**save**(*cb*[, *db*])
+### <a href="Model#_save" name="_save">#</a> Model.**save**(*cb*[, *db*])
 
 Saves the model to a supplied adapter. This is usually used by the CouchCushion
 object to save the document, as the adapter isn't always included as part of a
