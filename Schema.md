@@ -15,7 +15,8 @@ cushion.model('Book', {
     title: String,
     author: String,
     currentPageNumber: { field: Number, default: 1 },
-    pages: Array
+    pages: Array,
+    type: { field: 'constant', value: 'book' }
 });
 
 ```
@@ -31,7 +32,8 @@ var BookSchema = new cushion.Schema({
     title: String,
     author: String,
     currentPageNumber: { field: Number, default: 1 },
-    pages: Array
+    pages: Array,
+    type: { field: 'constant', value: 'book' }
 });
 
 // However, through manipulating the schema object itself we can do more things
