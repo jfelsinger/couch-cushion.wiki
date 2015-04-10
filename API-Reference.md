@@ -41,12 +41,12 @@
 
 ## [Schema](Schema)
 
-* [Schema](Field#m_schema) - construct the schema.
-* [Schema.compute](Field#m_compute) - add a computed property.
-* [Schema.method](Field#m_method) - add a schema method.
+* [Schema](Schema#m_schema) - construct the schema.
+* [Schema.compute](Schema#m_compute) - add a computed property.
+* [Schema.method](Schema#m_method) - add a schema method.
 
 **Properties**
 
-* [Schema.schema](Field#p_schema) - object representation of the base schema.
-* [Schema.computed](Field#p_computed) - computed properties for the schema.
-* [Schema.methods](Field#p_methods) - schema methods.
+* [Schema.schema](Schema#p_schema) - object representation of the base schema.
+* [Schema.computed](Schema#p_computed) - computed properties for the schema.
+* [Schema.methods](Schema#p_methods) - schema methods.
